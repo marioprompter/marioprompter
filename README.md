@@ -1,5 +1,3 @@
-[![La IA, por dentro. Un edificio ilustrado responde a una pregunta palabra a palabra](portada.png)](https://marioprompter.es/)
+[![La IA, en cristiano](portada.svg)](https://marioprompter.es/)
 
-La IA, por dentro. Agentes y machine learning en banca, donde hay que explicar cada decisión.
-
-[marioprompter.es](https://marioprompter.es/) · [X](https://x.com/marioprompter) · [Substack](https://substack.com/@marioprompter) · [Instagram](https://www.instagram.com/marioprompter/)
+[marioprompter.es](https://marioprompter.es/) · [Instagram](https://www.instagram.com/marioprompter/) · [TikTok](https://www.tiktok.com/@marioprompter) · [YouTube](https://www.youtube.com/@marioprompter) · [X](https://x.com/marioprompter) · [Substack](https://substack.com/@marioprompter)
